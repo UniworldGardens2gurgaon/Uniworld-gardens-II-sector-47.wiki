@@ -29,4 +29,3 @@ Property	Size (Sq.Ft)	Price	Floor Plan
 Note :
 * BHK - Bedroom, Hall and Kitchen, SQ/SR - Servant, ST/STD - Study, T- Toilet
 * Above mentioned area is Super built-up area. All prices mentioned above are approximate and basic price only. PLC, Car Parking, Maintenance, Club charges etc as applicable.
-- See more at: http://www.guptapromoters.com/gurgaon-property/uniworld-gardens-2-gurgaon/#sthash.JByNwDOd.dpuf
